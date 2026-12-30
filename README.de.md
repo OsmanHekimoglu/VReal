@@ -4,7 +4,7 @@
 
 VReal hilft Menschen mit Sehschwäche und Farbenblindheit. Es zeigt deine Umgebung in Echtzeit, mit deinem Android-Handy und einer einfachen VR-Brille fürs Handy. Du kannst vergrößern, Texte hervorheben und die Farben an deine Augen anpassen.
 
-## [⬇ VReal 1.0.0 herunterladen (Android-APK)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal-1.0.0.apk)
+## [⬇ VReal 1.0.1 herunterladen (Android-APK)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal.apk)
 
 ![VReal in vier Schritten: Handy, Brille und Fernbedienung; Handy in die Brille legen; aufsetzen und der Stimme folgen; kleine Schrift lesen](foto/vreal-de.jpg)
 
@@ -21,18 +21,29 @@ VReal hilft Menschen mit Sehschwäche und Farbenblindheit. Es zeigt deine Umgebu
 3. Öffne VReal, wähle deine Sprache, lies die Gesundheitshinweise und erlaube die Kamera.
 4. Starte die **Einrichtung mit Sprache**, setz die Brille auf und folge der Stimme.
 
-**Tipp:** Tippe jederzeit mit drei Fingern auf den Bildschirm, um die Einstellungen zu öffnen.
+**Tipp:** Tippe jederzeit mit drei Fingern auf den Bildschirm, um die Einstellungen zu öffnen. Du kannst auch zwei Finger, Doppeltippen oder langes Drücken wählen.
 
 ## Funktionen
 
 - Live-Kamerabild für beide Augen, mit Zoom
 - Lesefilter: hoher Kontrast, dickere und schärfere Buchstaben, weniger Rauschen und Wackeln
-- Farbfilter bei Farbenblindheit, mit eingebautem Test und druckbarem Farbblatt
+- Farbfilter bei Farbenblindheit, auf deine Augen abgestimmt, mit eingebautem Test und druckbarem Farbblatt
 - Sprachgeführte Einrichtung für Tasten, Augenabstand, Bildgröße und Linsenkorrektur
 - Lernbare Tasten für fast jede Bluetooth-Fernbedienung
 - TV-Modus mit gleichbleibender Helligkeit
 - Optional: Foto machen und eine KI fragen, mit eigenem Dienst und Schlüssel
 - Sechs Sprachen: Deutsch, Englisch, Türkisch, Französisch, Spanisch, Chinesisch
+
+## Neu in 1.0.1
+
+- Der Farbfilter findet jetzt die Farben, die du verwechselst, trennt sie und lässt die übrigen vertraut. Jede Farbe lässt sich auch von Hand einstellen.
+- Behoben: In 1.0.0 ließ sich der Farbfilter nicht speichern.
+- Farbflecken bei wenig Licht werden bei eingeschaltetem Farbfilter entfernt.
+- Vier Wege, die Einstellungen zu öffnen.
+- Ringe und andere Bluetooth-Fernbedienungen arbeiten zuverlässiger, und bereits belegte Tasten sind markiert.
+- Eine Scan-Animation mit Ton, während die KI ein Foto ansieht. Die KI lässt sich ausschalten.
+
+Zum Aktualisieren installierst du die neue Datei über die alte. Deine Einstellungen bleiben erhalten.
 
 ## Datenschutz
 

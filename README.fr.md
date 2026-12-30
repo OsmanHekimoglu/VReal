@@ -4,7 +4,7 @@
 
 VReal a été créé pour aider les personnes malvoyantes et daltoniennes. Il montre ce qui t’entoure en temps réel, avec ton téléphone Android et un simple casque VR pour téléphone. Tu peux agrandir l’image, faire ressortir les textes et adapter les couleurs à tes yeux.
 
-## [⬇ Télécharger VReal 1.0.0 (APK Android)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal-1.0.0.apk)
+## [⬇ Télécharger VReal 1.0.1 (APK Android)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal.apk)
 
 ![VReal en quatre étapes : un téléphone, un casque et une télécommande ; placer le téléphone ; mettre le casque et suivre la voix ; lire les petits textes](foto/vreal-fr.jpg)
 
@@ -21,18 +21,29 @@ VReal a été créé pour aider les personnes malvoyantes et daltoniennes. Il mo
 3. Ouvre VReal, choisis ta langue, lis les avertissements de santé et autorise la caméra.
 4. Lance l’**installation guidée par la voix**, mets le casque et suis la voix.
 
-**Astuce:** Touche l’écran avec trois doigts pour ouvrir les réglages à tout moment.
+**Astuce:** Touche l’écran avec trois doigts pour ouvrir les réglages à tout moment. Tu peux aussi choisir deux doigts, un double appui ou un appui long.
 
 ## Fonctions
 
 - Image de la caméra en direct pour les deux yeux, avec zoom
 - Filtre de lecture : fort contraste, lettres plus épaisses et plus nettes, moins de grain et de tremblement
-- Filtre de couleurs pour le daltonisme, avec test intégré et feuille de couleurs à imprimer
+- Filtre de couleurs pour le daltonisme, réglé selon tes propres yeux, avec test intégré et feuille de couleurs à imprimer
 - Installation vocale : touches, écart des yeux, taille de l’image et correction des lentilles
 - Touches à apprendre pour presque toutes les télécommandes Bluetooth
 - Mode TV qui garde une luminosité stable
 - En option : prendre une photo et interroger une IA, avec ton propre service et ta clé
 - Six langues : français, anglais, turc, allemand, espagnol, chinois
+
+## Nouveautés de la version 1.0.1
+
+- Le filtre de couleurs trouve maintenant les couleurs que tu confonds, les sépare et garde les autres familières. Chaque couleur se règle aussi à la main.
+- Corrigé : dans la version 1.0.0, le filtre de couleurs ne pouvait pas être enregistré.
+- Les taches de couleur en faible lumière sont nettoyées quand le filtre de couleurs est activé.
+- Quatre façons d’ouvrir les réglages.
+- Les bagues et autres télécommandes Bluetooth fonctionnent de façon plus fiable, et les touches déjà réglées sont marquées.
+- Une animation et un son pendant que l’IA regarde une photo. L’IA peut être désactivée.
+
+Pour mettre à jour, installe le nouveau fichier par-dessus l’ancien. Tes réglages sont conservés.
 
 ## Vie privée
 

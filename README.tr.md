@@ -4,7 +4,7 @@
 
 VReal, az görenlere ve renk körlerine yardımcı olmak için yapıldı. Android telefonun ve basit bir telefon VR gözlüğüyle çevreni gerçek zamanlı gösterir. Görüntüyü yakınlaştırabilir, yazıları belirginleştirebilir, renkleri gözüne göre ayarlayabilirsin.
 
-## [⬇ VReal 1.0.0’ı indir (Android APK)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal-1.0.0.apk)
+## [⬇ VReal 1.0.1’i indir (Android APK)](https://github.com/OsmanHekimoglu/VReal/releases/latest/download/VReal.apk)
 
 ![Dört adımda VReal: telefon, gözlük ve kumanda edin; telefonu gözlüğe tak; gözlüğü takıp sesi dinle; küçük yazıyı oku](foto/vreal-tr.jpg)
 
@@ -21,18 +21,29 @@ VReal, az görenlere ve renk körlerine yardımcı olmak için yapıldı. Androi
 3. VReal’ı aç, dilini seç, sağlık uyarılarını oku ve kamera izni ver.
 4. **Sesli kurulum** düğmesine bas, gözlüğü tak ve sesi izle.
 
-**İpucu:** Ayarları açmak için istediğin an ekrana üç parmakla dokun.
+**İpucu:** Ayarları açmak için istediğin an ekrana üç parmakla dokun. İstersen iki parmak, çift dokunma veya basılı tutma da seçebilirsin.
 
 ## Özellikler
 
 - İki göze canlı kamera görüntüsü ve yakınlaştırma
 - Okuma filtresi: yüksek kontrast, daha kalın ve keskin harfler, daha az kumlanma ve titreme
-- Renk körlüğü için renk filtresi, uygulama içi test ve yazdırılabilir renk kâğıdı
+- Renk körlüğü için senin gözüne göre ayarlanan renk filtresi, uygulama içi test ve yazdırılabilir renk kâğıdı
 - Tuşlar, göz aralığı, görüntü büyüklüğü ve mercek düzeltmesi için sesli kurulum
 - Hemen her Bluetooth kumandaya tuş tanıtma
 - Parlaklığı sabit tutan TV modu
 - İsteğe bağlı: kendi servisin ve anahtarınla fotoğraf çekip yapay zekâya sorma
 - Altı dil: Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, Çince
+
+## 1.0.1’de yeni
+
+- Renk filtresi artık karıştırdığın renkleri bulup ayırıyor, diğerlerini tanıdık bırakıyor. İstersen her rengi elle de ayarlarsın.
+- Düzeltildi: 1.0.0’da renk filtresi kaydedilemiyordu.
+- Renk filtresi açıkken loş yerde gezen renk lekeleri temizleniyor.
+- Ayarları açmanın dört yolu var.
+- Yüzük ve diğer Bluetooth kumandalar daha güvenilir çalışıyor, tanıtılmış tuşlar işaretli görünüyor.
+- Yapay zekâ fotoğrafa bakarken tarama animasyonu ve sesi var. Yapay zekâ kapatılabilir.
+
+Güncellemek için yeni dosyayı eskisinin üstüne kur. Ayarların silinmez.
 
 ## Gizlilik
 
